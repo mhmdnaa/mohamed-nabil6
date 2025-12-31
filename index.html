@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cosmos Space Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <div class="brand">
+    <i class="fa-solid fa-rocket"></i>
+    <div>
+      <div>COSMOS</div>
+      <small class="small">Space Dashboard</small>
+    </div>
+  </div>
+
+  <div class="menu">
+    <a href="#" class="active" onclick="showPage('today',this)">
+      <i class="fa-regular fa-star"></i> Today in Space
+    </a>
+    <a href="#" onclick="showPage('launches',this)">
+      <i class="fa-solid fa-rocket"></i> Launches
+    </a>
+    <a href="#" onclick="showPage('planets',this)">
+      <i class="fa-solid fa-globe"></i> Planets
+    </a>
+  </div>
+</div>
+
+<!-- Content -->
+<div class="content">
+
+<!-- Top -->
+<div class="topbar">
+  <div>
+    <h4 id="title">Today in Space</h4>
+    <div class="small">Real-time space data from NASA & SpaceDevs</div>
+  </div>
+  <div class="stats">
+    <span>🟢 Live Data</span>
+    <span>🪐 8 Planets</span>
+    <span>🚀 10 Launches</span>
+  </div>
+</div>
+
+<!-- TODAY (زي ما كان) -->
+<div id="today">
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <div class="card p-3">
+        <img src="image/لالا.png">
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="card p-4">
+        <h5>M1: The Crab Nebula</h5>
+        <div class="small mb-2">December 29, 2025</div>
+        <p class="small">
+          This is the mess that is left when a star explodes...
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LAUNCHES -->
+<div id="launches" class="hidden">
+
+  <div class="launch-main">
+    <div class="card p-4">
+      <span class="badge-custom mb-2 d-inline-block">Featured Launch</span>
+      <h5>Soyuz 2.1b / Fregat-M</h5>
+      <div class="small mb-2">Sunday, December 28, 2025 · Russia</div>
+      <p class="small">
+        Russian Earth observation satellites launched from Vostochny.
+      </p>
+      <button class="btn btn-primary btn-sm mt-2">View Full Details</button>
+    </div>
+
+    <div class="card p-3">
+      <img src="image/huh.webp">
+    </div>
+  </div>
+
+  <h6 class="mb-3">All Upcoming Launches</h6>
+
+  <div class="launch-grid">
+    <div class="card p-3">
+      <img src="image/uuy.webp">
+      <h6 class="mt-2">Falcon 9 Block 5</h6>
+      <div class="small">USA</div>
+    </div>
+
+    <div class="card p-3">
+      <img src="image/nnn.jpg">
+      <h6 class="mt-2">Long March 7A</h6>
+      <div class="small">China</div>
+    </div>
+
+    <div class="card p-3">
+      <img src="image/lololo.webp">
+      <h6 class="mt-2">PSLV-DL</h6>
+      <div class="small">India</div>
+    </div>
+    <div class="card p-3">
+      <img src="image/luo.webp">
+      <h6 class="mt-2">PSLV-DL</h6>
+      <div class="small">India</div>
+    </div>
+    <div class="card p-3">
+      <img src="image/uuu.png">
+      <h6 class="mt-2">PSLV-DL</h6>
+      <div class="small">India</div>
+    </div>
+    <div class="card p-3">
+      <img src="image/uuy.webp">
+      <h6 class="mt-2">PSLV-DL</h6>
+      <div class="small">India</div>
+    </div>
+    <div class="card p-3">
+      <img src="image/lolo.jfif">
+      <h6 class="mt-2">PSLV-DL</h6>
+      <div class="small">India</div>
+    </div>
+    <div class="card p-3">
+      <img src="image/nn.jpg">
+      <h6 class="mt-2">PSLV-DL</h6>
+      <div class="small">India</div>
+    </div>
+    <div class="card p-3">
+      <img src="image/nnn.jpg">
+      <h6 class="mt-2">PSLV-DL</h6>
+      <div class="small">India</div>
+    </div>
+    
+  </div>
+
+</div>
+
+<!-- PLANETS -->
+<div id="planets" class="hidden">
+
+  <div class="planet-row">
+    <div class="planet-item">
+      <div class="planet-icon" style="background: linear-gradient(to right, #2d3bffea, #7b9afe);"></div>
+      Uranus
+    </div>
+    <div class="planet-item">
+      <div class="planet-icon" style="background: linear-gradient(to right, #8901be, #b319b3);"></div>
+      Neptune
+    </div>
+    <div class="planet-item">
+      <div class="planet-icon" style="background: linear-gradient(to right, #ff7e5f, #ffcca4);"></div>
+      Jupiter
+    </div>
+    <div class="planet-item">
+      <div class="planet-icon" style="background: linear-gradient(to right, #b13010, #bd885f);"></div>
+      Mars
+    </div>
+    <div class="planet-item">
+      <div class="planet-icon" style="background: linear-gradient(to right, #fff8f6, #f8f8f88a);"></div>
+      Mercury
+    </div>
+    <div class="planet-item">
+      <div class="planet-icon" style="background: linear-gradient(to right, #e8eb5c, #aeb641);"></div>
+     Saturn
+    </div>
+    <div class="planet-item">
+      <div class="planet-icon" style="background: linear-gradient(to right, #3be766, #ccffb8);"></div>
+      Earth
+    </div>
+    <div class="planet-item">
+      <div class="planet-icon" style="background: linear-gradient(to right, #5ffff7, #06928b);"></div>
+      Venus
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <div class="card p-4">
+        <h5>Earth</h5>
+        <p class="small">
+          Earth is the third planet from the Sun and the only known planet with life.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-lg-5">
+      <div class="card p-4">
+        <h6>Quick Facts</h6>
+        <ul class="small">
+          <li>Radius: 6371 km</li>
+          <li>Moons: 1</li>
+          <li>Gravity: 9.8 m/s²</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card p-4 mt-4">
+    <h5>Planet Comparison</h5>
+    <table class="table table-dark table-borderless mt-3">
+      <thead>
+        <tr>
+          <th>Planet</th>
+          <th>Mass</th>
+          <th>Moons</th>
+          <th>Year</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Earth</td><td>1</td><td>1</td><td>365 days</td></tr>
+        <tr><td>Mars</td><td>0.11</td><td>2</td><td>687 days</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+</div>
+
+
+<script src="Chart.js"></script>
+</body>
+</html>

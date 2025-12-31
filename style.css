@@ -1,0 +1,160 @@
+:root{
+  --bg1:#070b16;
+  --bg2:#0b1530;
+  --sidebar:#0b1226;
+  --card:#0f1b3d;
+  --border:#1e2a52;
+  --primary:#3b82f6;
+  --text:#e5e7eb;
+  --muted:#94a3b8;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:Inter,sans-serif;
+  background:linear-gradient(180deg,#050816 0%,#070c22 100%);
+  color:var(--text);
+}
+
+/* Sidebar */
+.sidebar{
+  width:260px;
+  height:100vh;
+  position:fixed;
+  background:linear-gradient(180deg,#0b1226,#070b16);
+  border-right:1px solid var(--border);
+  padding:20px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:700;
+  margin-bottom:40px;
+}
+
+.brand i{
+  background:#6366f1;
+  padding:10px;
+  border-radius:10px;
+}
+
+.menu a{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:12px 14px;
+  border-radius:10px;
+  color:var(--muted);
+  text-decoration:none;
+  margin-bottom:8px;
+  transition:.3s;
+}
+
+.menu a.active,
+.menu a:hover{
+  background:#13204a;
+  color:#fff;
+}
+
+/* Content */
+.content{
+  margin-left:260px;
+  padding:30px 40px;
+}
+
+/* Header */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.stats span{
+  background:#0f1b3d;
+  border:1px solid var(--border);
+  padding:6px 12px;
+  border-radius:20px;
+  margin-left:10px;
+  font-size:13px;
+}
+
+/* Cards */
+.card{
+  background:linear-gradient(180deg,#0f1b3d,#0b1530);
+  border:1px solid var(--border);
+  border-radius:16px;
+  color:#fff;
+  transition: 0.5s;
+}
+
+.card:hover{
+  color: #3b82f6;
+
+}
+
+.card img{
+  border-radius:14px;
+  width:100%;
+  transition: 0.5s;
+}
+
+.card img:hover{
+  transform: scale(1.05);
+}
+
+.small{color:var(--muted);font-size:14px}
+.hidden{display:none}
+
+/* Launches */
+.launch-main{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:24px;
+  margin-bottom:30px;
+}
+
+.badge-custom{
+  background:#13204a;
+  border:1px solid var(--border);
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+.launch-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+/* Planets */
+.planet-row{
+  display:flex;
+  gap:16px;
+  margin-bottom:30px;
+}
+
+.planet-item{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:16px;
+  text-align:center;
+  width:120px;
+}
+
+.planet-icon{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  margin:auto;
+  margin-bottom:10px;
+}
+
+table{color:#fff}
+thead{background:#0f1b3d}
